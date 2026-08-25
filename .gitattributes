@@ -1,0 +1,2 @@
+# .trc are LeCroy binary waveform files - never apply text/EOL conversion
+*.trc binary
